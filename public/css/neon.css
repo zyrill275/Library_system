@@ -1,0 +1,28 @@
+/* "Midnight library" theme. Delete its <link> in the layout to undo. */
+[data-theme=dark]{--pico-background-color:#0d0a1f;--pico-color:#e9e6ff;--pico-primary:#ffc45c;--pico-primary-background:#7c4dff;--pico-primary-hover:#ffdc9c;--pico-primary-hover-background:#9670ff;--pico-primary-inverse:#fff;--pico-form-element-background-color:#1b1638;--pico-form-element-border-color:#3b3270}
+[data-theme=dark] body{background:radial-gradient(40rem 30rem at 85% 0,rgba(124,77,255,.35),transparent),radial-gradient(35rem 30rem at 20% 100%,rgba(0,209,178,.22),transparent),#0d0a1f;background-attachment:fixed}
+[data-theme=dark] :is(h1,h2,h3){color:#fff}
+[data-theme=dark] :is(.panel,.book,.filters,.stats a,.auth),[data-theme=dark] main form:not(.filters):not(.actions form):not(.hero form){background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(14px)}
+[data-theme=dark] .hero{background:linear-gradient(120deg,#3a1c8f,#7c2a78 55%,#c9563c);box-shadow:0 24px 60px rgba(124,77,255,.35)}
+[data-theme=dark] .hero p{color:#ffe0a8}
+[data-theme=dark] .auth aside{background:linear-gradient(160deg,#3a1c8f,#7c2a78)}
+.hero{padding:4rem 3rem}.hero h1{font-size:clamp(2.2rem,5vw,3.8rem)}
+.stats a{position:relative;overflow:hidden;padding:1.4rem}
+[data-theme=dark] .stats a{color:#e9e6ff}
+.stats b{font-size:3.4rem;line-height:1.1;background:linear-gradient(90deg,#ffc45c,#ff6f91);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats .late b{color:transparent}
+h2{display:flex;align-items:center;gap:.6rem}h2::before{content:"";width:.4rem;height:1.3rem;border-radius:1rem;background:linear-gradient(#ffc45c,#ff6f91)}
+.auth aside h2::before{display:none}
+.book:hover{box-shadow:0 0 0 2px #ffc45c,0 14px 40px rgba(124,77,255,.45)}
+.shelfline{border-bottom-color:#7c4dff;box-shadow:0 14px 22px -10px #7c4dff}
+progress::-webkit-progress-value{background:linear-gradient(90deg,#00d1b2,#7c4dff)}
+/* sidebar on wide screens */
+@media (min-width:62rem){
+  body{padding-left:14rem}
+  .top{position:fixed;inset:0 auto 0 0;width:14rem;margin:0;border:0;border-right:1px solid rgba(255,255,255,.12);background:#120d2b;overflow-y:auto}
+  .top nav,.top nav ul{flex-direction:column;align-items:stretch;justify-content:flex-start;margin:0}
+  .top nav{padding:1.5rem 1rem;gap:1.5rem}
+  .top nav li{padding:.3rem 0}
+  .top nav li a{display:block;margin:0;padding:.7rem 1rem;border-radius:.7rem;text-decoration:none}
+  .top nav li a:hover,.top nav a[aria-current]{background:linear-gradient(90deg,#7c4dff,#c2459a)}
+}
