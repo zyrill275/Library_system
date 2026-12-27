@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@yield('title', 'Library System')</title>
+    <title>@yield('title', config('app.name'))</title>
     <link rel="stylesheet" href="{{ asset('css/pico.min.css') }}">
     <link rel="stylesheet" href="{{ asset('css/pro.css') }}?v=6">
     <script>
@@ -16,7 +16,7 @@
     <div class="top">
         <nav class="container">
             <ul>
-                <li><strong>📚 Library System</strong></li>
+                <li><strong>📚 {{ config('app.name') }}</strong></li>
             </ul>
             <ul>
                 <li><button type="button" id="theme" aria-label="Toggle night mode">🌓</button></li>
@@ -45,7 +45,7 @@
         @endif
         @yield('content')
     </main>
-    <footer>Library System, {{ date('Y') }}</footer>
+    <footer>{{ config('app.name') }}, {{ date('Y') }}</footer>
     <script>
         document.getElementById('theme').onclick = () => {
             const root = document.documentElement;
